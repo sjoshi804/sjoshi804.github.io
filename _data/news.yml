@@ -6,6 +6,9 @@
 #   text : markdown (links, **bold**, _italic_ all work)
 # =============================================================
 
+- date: "Dec 2026"
+  text: "Promoted to **Director of Research at DatologyAI**."
+
 - date: "2026"
   text: "**20/20 Vision Language Models** — the culmination of our multimodal team's year of work — is out. [arXiv](https://arxiv.org/abs/2605.11405) · [blog](https://www.datologyai.com/blog/2020-vision-language-models-a-prescription-for-better-vlms-through-data-curation-alone)"
 

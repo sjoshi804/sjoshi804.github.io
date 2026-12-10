@@ -17,7 +17,7 @@ Education
 
 Work experience
 ======
-* June 2025 - Present: Member of Technical Staff at **DatologyAI**
+* June 2025 - Present: Director of Research at **DatologyAI**
   * Leading data curation for Vision-Language Models (VLMs)
   * Started as Research Scientist Intern, converted to MTS
 

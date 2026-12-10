@@ -1,6 +1,6 @@
 # sjoshi804.github.io — maintenance guide
 
-Personal site for Siddharth Joshi (MTS at DatologyAI, leading multimodal data curation).
+Personal site for Siddharth Joshi (Director of Research at DatologyAI, leading multimodal data curation).
 Jekyll, deployed on GitHub Pages from `master`. Pushing to `master` redeploys automatically.
 
 ## How the homepage works (READ THIS FIRST)

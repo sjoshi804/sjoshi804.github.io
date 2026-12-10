@@ -4,7 +4,7 @@
 # =============================================================
 
 # eyebrow pill above the headline — leave commented out to hide it entirely
-# eyebrow: "Member of Technical Staff · DatologyAI"
+# eyebrow: "Director of Research · DatologyAI"
 
 # Hero headline. Wrap the highlighted span in [hl]...[/hl].
 headline: "Better models through [hl]better data[/hl]"

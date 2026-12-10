@@ -17,7 +17,7 @@ locale                   : "en-US"
 title                    : "Siddharth Joshi"
 title_separator          : "-"
 name                     : &name "Siddharth Joshi"
-description              : &description "Member of Technical Staff at DatologyAI — leading multimodal data curation."
+description              : &description "Director of Research at DatologyAI — leading multimodal data curation."
 url                      : https://sjoshi804.github.io 
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sjoshi804/sjoshi804.github.io"
@@ -89,7 +89,7 @@ analytics:
 author:
   name             : "Siddharth Joshi"
   avatar           : "profile.png"
-  bio              : "MTS at DatologyAI. Fourth Year CS PhD at UCLA. Interested in Data Curation for Efficient and Robust Learning.
+  bio              : "Director of Research at DatologyAI. Fourth Year CS PhD at UCLA. Interested in Data Curation for Efficient and Robust Learning.
                       Always open to chat!"
   employer         : "DatologyAI / UCLA"
   googlescholar    : "https://scholar.google.com/citations?user=M1YgSpUAAAAJ&hl=en"
